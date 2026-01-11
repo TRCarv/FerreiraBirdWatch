@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Ferreira Birdwatching e Design</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <!-- HEADER -->
+        <header class="header">
+            <a href="#" class="logo">
+                <img
+                    src="./image/logo.png"
+                    alt="Logotipo Ferreira Birdwatching e Design"
+            /></a>
+
+            <nav class="navbar">
+                <a href="#home">home</a>
+                <a href="#about">sobre</a>
+                <a href="#menu">galeria</a>
+                <a href="#products">produtos</a>
+                <a href="#review">avaliações</a>
+                <a href="#parceiros">parceiros</a>
+            </nav>
+            <div class="icons">
+                <div><ion-icon name="person"></ion-icon></div>
+                <div><ion-icon name="search"></ion-icon></div>
+                <div><ion-icon name="cart"></ion-icon></div>
+                <div id="menu-btn"><ion-icon name="menu"></ion-icon></div>
+            </div>
+        </header>
+        <!-- HOME -->
+        <section class="home" id="home">
+            <div class="content">
+                <h3>Bem-vindo à Ferreira Birdwatching</h3>
+                <p>Descubra um novo mundo na observação de aves.</p>
+                <a href="#" class="btn">Comece hoje mesmo</a>
+            </div>
+        </section>
+        <!-- SOBRE/ABOUT -->
+        <section class="about" id="about">
+            <h1 class="heading"><span>Sobre</span> nós</h1>
+            <div class="row">
+                <div class="image">
+                    <img
+                        src="./image/about.png"
+                        alt="Imagem de homens na mata. Imagem de pássaros"
+                    />
+                </div>
+                <div class="content">
+                    <h3>Por que observar pássaros?</h3>
+                    <p>
+                        Na Ferreira Birdwatching e Design, nossa história nasce
+                        de uma paixão genuína pelas cores, formas e
+                        comportamentos que tornam cada ave uma obra de arte
+                        viva. Para nós, a observação de aves (birdwatching) é
+                        muito mais do que um passatempo: é um convite para
+                        desacelerar e reconectar-se com a natureza, aguçando os
+                        sentidos para descobrir a beleza que muitas vezes passa
+                        despercebida.
+                    </p>
+                    <p>
+                        Além de promover o bem-estar mental e o relaxamento,
+                        essa prática desperta a consciência para a preservação
+                        ambiental, transformando cada observador em um guardião
+                        da biodiversidade. Unindo o olhar atento da ornitologia
+                        à criatividade do design, nossa missão é inspirar você a
+                        enxergar o mundo com novas lentes e admirar a liberdade
+                        que voa em nossos céus.
+                    </p>
+                    <a href="#" class="btn">Saiba mais</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERIA -->
+        <section id="menu" class="menu">
+            <h1 class="heading"><span>Galeria</span> de fotos</h1>
+
+            <div class="box-container">
+                <div class="box">
+                    <img
+                        src="./image/aracari-banana.png"
+                        alt="Araçari-banana"
+                        onclick="openImageModal(this.src)"
+                        style="cursor: pointer"
+                    />
+                    <h3>Araçari-banana</h3>
+                    <div class="icons">
+                        <a
+                            href="javascript:void(0)"
+                            class="btn-play"
+                            data-audio="./audio/aracari-banana.mp3"
+                        >
+                            <ion-icon name="play-circle"></ion-icon
+                        ></a>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img
+                        src="image/araponga.png"
+                        alt="Araponga"
+                        onclick="openImageModal(this.src)"
+                        style="cursor: pointer"
+                    />
+                    <h3>Araponga</h3>
+                    <div class="icons">
+                        <a
+                            href="javascript:void(0)"
+                            class="btn-play"
+                            data-audio="./audio/araponga.mp3"
+                        >
+                            <ion-icon name="play-circle"></ion-icon
+                        ></a>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img
+                        src="image/caneleiro-preto.png"
+                        alt="caneleiro-preto"
+                        onclick="openImageModal(this.src)"
+                        style="cursor: pointer"
+                    />
+                    <h3>Caneleiro-preto</h3>
+                    <div class="icons">
+                        <a
+                            href="javascript:void(0)"
+                            class="btn-play"
+                            data-audio="./audio/caneleiro-preto.mp3"
+                        >
+                            <ion-icon name="play-circle"></ion-icon
+                        ></a>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img
+                        src="image/coruja-buraqueira.png"
+                        alt="coruja-buraqueira"
+                        onclick="openImageModal(this.src)"
+                        style="cursor: pointer"
+                    />
+                    <h3>Coruja-buraqueira</h3>
+                    <div class="icons">
+                        <a
+                            href="javascript:void(0)"
+                            class="btn-play"
+                            data-audio="./audio/coruja-buraqueira.mp3"
+                        >
+                            <ion-icon name="play-circle"></ion-icon
+                        ></a>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img
+                        src="./image/cuspidor-de-mascara-preta.png"
+                        alt="cuspidor-de-mascara-preta"
+                        onclick="openImageModal(this.src)"
+                        style="cursor: pointer"
+                    />
+                    <h3>Cuspidor-de-mascara-preta</h3>
+                    <div class="icons">
+                        <a
+                            href="javascript:void(0)"
+                            class="btn-play"
+                            data-audio="./audio/cuspidor-de-mascara-preta.mp3"
+                        >
+                            <ion-icon name="play-circle"></ion-icon
+                        ></a>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img
+                        src="./image/murucututu-de-barriga-amarela.png"
+                        alt="Murucututu-de-barriga-amarela"
+                        onclick="openImageModal(this.src)"
+                        style="cursor: pointer"
+                    />
+                    <h3>Murucututu-de-barriga-amarela</h3>
+                    <div class="icons">
+                        <a
+                            href="javascript:void(0)"
+                            class="btn-play"
+                            data-audio="./audio/murucututu-de-barriga-amarela.mp3"
+                        >
+                            <ion-icon name="play-circle"></ion-icon
+                        ></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROMOÇÕES / PRODUCTS -->
+        <section id="products" class="products">
+            <h1 class="heading">Nossos <span>Produtos</span></h1>
+            <div class="box-container">
+                <div class="box">
+                    <div class="icons">
+                        <a href="#menu"> <ion-icon name="cart"></ion-icon> </a>
+                        <a href="#"> <ion-icon name="heart"></ion-icon> </a>
+                        <a href="#"> <ion-icon name="eye"></ion-icon> </a>
+                    </div>
+
+                    <div class="image">
+                        <img
+                            src="./image/produto1.png"
+                            alt="Folder/Cartaz"
+                            onclick="openImageModal(this.src)"
+                            style="cursor: pointer"
+                        />
+                    </div>
+
+                    <div class="content">
+                        <h3>Folder/Cartaz</h3>
+
+                        <div class="stars">
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                        </div>
+                        <div class="price">R$65.00 <span>a partir</span></div>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="icons">
+                        <a href="#menu"> <ion-icon name="cart"></ion-icon> </a>
+                        <a href="#"> <ion-icon name="heart"></ion-icon> </a>
+                        <a href="#"> <ion-icon name="eye"></ion-icon> </a>
+                    </div>
+
+                    <div class="image">
+                        <img
+                            src="./image/produto2.png"
+                            alt="caneca"
+                            onclick="openImageModal(this.src)"
+                            style="cursor: pointer"
+                        />
+                    </div>
+
+                    <div class="content">
+                        <h3>Canecas de aves</h3>
+                        <div class="stars">
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                        </div>
+                        <div class="price">R$50.00 <span>a partir</span></div>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="icons">
+                        <a href="#menu"> <ion-icon name="cart"></ion-icon> </a>
+                        <a href="#"> <ion-icon name="heart"></ion-icon> </a>
+                        <a href="#"> <ion-icon name="eye"></ion-icon> </a>
+                    </div>
+
+                    <div class="image">
+                        <img
+                            src="./image/produto3.png"
+                            alt="Caneca + Folder"
+                            onclick="openImageModal(this.src)"
+                            style="cursor: pointer"
+                        />
+                    </div>
+
+                    <div class="content">
+                        <h3>Caneca + Folder</h3>
+                        <div class="stars">
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star-half"></ion-icon> </i>
+                        </div>
+                        <div class="price">R$80.00 <span>a partir</span></div>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <div class="icons">
+                        <a href="#menu"> <ion-icon name="cart"></ion-icon> </a>
+                        <a href="#"> <ion-icon name="heart"></ion-icon> </a>
+                        <a href="#"> <ion-icon name="eye"></ion-icon> </a>
+                    </div>
+
+                    <div class="image">
+                        <img
+                            src="./image/produto4.png"
+                            alt="Poster"
+                            onclick="openImageModal(this.src)"
+                            style="cursor: pointer"
+                        />
+                    </div>
+
+                    <div class="content">
+                        <h3>Poster</h3>
+                        <div class="stars">
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star"></ion-icon> </i>
+                            <i> <ion-icon name="star-half"></ion-icon> </i>
+                        </div>
+                        <div class="price">R$80.00 <span>a partir</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REVIEW / AVALIAÇÕES -->
+        <section class="review" id="review">
+            <h1 class="heading">o que nossos <span>cliente dizem</span></h1>
+            <div class="box-container">
+                <div class="box">
+                    <p>
+                        Mauris convallis molestie nulla, at pellentesque massa
+                        ultricies at. Vestibulum tristique, orci ut finibus
+                        euismod, neque justo commodo ligula, non luctus ligula
+                        eros non tellus. Phasellus at nunc blandit, tempor nisl
+                        nec, sollicitudin elit. Proin ut sapien eget nunc
+                        tristique vulputate vitae a libero. Phasellus rutrum
+                        consectetur vehicula. Phasellus porttitor, dui id
+                        posuere accumsan, turpis dui dictum leo, molestie
+                        egestas felis sapien id mauris. Morbi vel faucibus nisi.
+                        Quisque ligula neque, ultricies eget facilisis blandit,
+                        commodo nec diam. Sed faucibus dui at felis iaculis
+                        tincidunt. Aenean ullamcorper lacinia mi at auctor. Cras
+                        convallis venenatis leo, nec bibendum ligula. Quisque ut
+                        arcu vitae nunc efficitur lacinia. Pellentesque habitant
+                        morbi tristique senectus et netus et malesuada fames ac
+                        turpis egestas.
+                    </p>
+                    <img
+                        class="user"
+                        src="image/cliente_1.jpg"
+                        alt="Foto de um rapaz"
+                    />
+                    <h3>Thiago Carvalho</h3>
+
+                    <div class="stars">
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <p>
+                        Mauris convallis molestie nulla, at pellentesque massa
+                        ultricies at. Vestibulum tristique, orci ut finibus
+                        euismod, neque justo commodo ligula, non luctus ligula
+                        eros non tellus. Phasellus at nunc blandit, tempor nisl
+                        nec, sollicitudin elit. Proin ut sapien eget nunc
+                        tristique vulputate vitae a libero. Phasellus rutrum
+                        consectetur vehicula. Phasellus porttitor, dui id
+                        posuere accumsan, turpis dui dictum leo, molestie
+                        egestas felis sapien id mauris. Morbi vel faucibus nisi.
+                        Quisque ligula neque, ultricies eget facilisis blandit,
+                        commodo nec diam. Sed faucibus dui at felis iaculis
+                        tincidunt. Aenean ullamcorper lacinia mi at auctor. Cras
+                        convallis venenatis leo, nec bibendum ligula. Quisque ut
+                        arcu vitae nunc efficitur lacinia. Pellentesque habitant
+                        morbi tristique senectus et netus et malesuada fames ac
+                        turpis egestas.
+                    </p>
+                    <img
+                        class="user"
+                        src="image/cliente_2.jpg"
+                        alt="Foto de um rapaz"
+                    />
+                    <h3>Joãozinho</h3>
+
+                    <div class="stars">
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <p>
+                        Mauris convallis molestie nulla, at pellentesque massa
+                        ultricies at. Vestibulum tristique, orci ut finibus
+                        euismod, neque justo commodo ligula, non luctus ligula
+                        eros non tellus. Phasellus at nunc blandit, tempor nisl
+                        nec, sollicitudin elit. Proin ut sapien eget nunc
+                        tristique vulputate vitae a libero. Phasellus rutrum
+                        consectetur vehicula. Phasellus porttitor, dui id
+                        posuere accumsan, turpis dui dictum leo, molestie
+                        egestas felis sapien id mauris. Morbi vel faucibus nisi.
+                        Quisque ligula neque, ultricies eget facilisis blandit,
+                        commodo nec diam. Sed faucibus dui at felis iaculis
+                        tincidunt. Aenean ullamcorper lacinia mi at auctor. Cras
+                        convallis venenatis leo, nec bibendum ligula. Quisque ut
+                        arcu vitae nunc efficitur lacinia. Pellentesque habitant
+                        morbi tristique senectus et netus et malesuada fames ac
+                        turpis egestas.
+                    </p>
+                    <img
+                        class="user"
+                        src="image/cliente_3.jpg"
+                        alt="Foto de um rapaz"
+                    />
+                    <h3>Fulaninho</h3>
+
+                    <div class="stars">
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                        <i> <ion-icon name="star"></ion-icon> </i>
+                        <i> <ion-icon name="star-half"></ion-icon> </i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RODAPÉ -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-col">
+                    <h4 class="heading-footer">
+                        Ferreira <span>Birdwatching</span>
+                    </h4>
+                    <ul>
+                        <li>
+                            <a href="#about">Sobre nós</a>
+                        </li>
+                        <li>
+                            <a href="#menu">Galeria</a>
+                        </li>
+                        <li>
+                            <a href="#">Política de Privacidade</a>
+                        </li>
+                        <li>
+                            <a href="#">Termos de Serviço</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="heading-footer">Obtenha <span>Ajuda</span></h4>
+                    <ul>
+                        <li>
+                            <a href="#">FAQ</a>
+                        </li>
+                        <li>
+                            <a href="#">Devoluções</a>
+                        </li>
+                        <li>
+                            <a href="#">Opções de Pagamento</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="heading-footer">Siga<span>-nos</span></h4>
+                    <div class="social-links">
+                        <a href="#"
+                            ><ion-icon name="logo-facebook"></ion-icon
+                        ></a>
+                        <a href="#"
+                            ><ion-icon name="logo-twitter"></ion-icon
+                        ></a>
+                        <a href="#"
+                            ><ion-icon name="logo-Instagram"></ion-icon
+                        ></a>
+                        <a href="#"
+                            ><ion-icon name="logo-LinkedIn"></ion-icon
+                        ></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2025 Ferreira Birdwatching e Design. Todos os
+                    direitos reservados
+                </p>
+            </div>
+        </footer>
+
+        <!-- import dos ícones -->
+        <script
+            type="module"
+            src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+        ></script>
+        <script
+            nomodule
+            src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+        ></script>
+
+        <script src="script.js"></script>
+
+        <!-- <ion-icon name="person"></ion-icon> - login -->
+        <!-- <ion-icon name="cart"></ion-icon> Cart -->
+        <!-- <ion-icon name="search"></ion-icon> Search -->
+        <!-- <ion-icon name="menu"></ion-icon> Menu -->
+        <!-- <ion-icon name="eye"></ion-icon> Olho -->
+        <!-- <ion-icon name="star"></ion-icon> Estrela-->
+        <!-- <ion-icon name="heart"></ion-icon> Coração-->
+        <!-- <ion-icon name="star-half"></ion-icon> Meia estrela -->
+        <!-- <ion-icon name="logo-facebook"></ion-icon> facebook -->
+        <!-- <ion-icon name="logo-twitter"></ion-icon> twitter -->
+        <!-- <ion-icon name="logo-twitter"></ion-icon> Instagram -->
+        <!-- <ion-icon name="logo-twitter"></ion-icon> Linkedin -->
+    </body>
+</html>

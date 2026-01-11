@@ -1,0 +1,569 @@
+/* GLOBAL */
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap");
+
+:root {
+    --main-color: #c28720;
+    --bg: #3a4525;
+    --bg-card: #2d341e;
+    --boder: 0.1rem solid rgba(255, 255, 255, 0.3);
+    --bg-light: #829659;
+}
+
+* {
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s linear;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 9rem;
+    scroll-behavior: smooth;
+}
+
+html::-webkit-scrollbar {
+    width: 0.8rem;
+}
+
+html::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+html::-webkit-scrollbar-thumb {
+    background: #fff;
+    border-radius: 5rem;
+}
+
+body {
+    background: var(--bg);
+}
+
+section {
+    padding: 2rem 7%;
+}
+
+.heading {
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+    padding-bottom: 3.5rem;
+    font-size: 4rem;
+}
+
+.heading span {
+    color: var(--main-color);
+    text-transform: uppercase;
+}
+
+.btn {
+    margin-top: 1rem;
+    display: inline-block;
+    padding: 0.9rem 3rem;
+    font-size: 1.7rem;
+    color: #fff;
+    background: var(--main-color);
+    cursor: pointer;
+}
+
+.btn:hover {
+    letter-spacing: 0.2rem;
+}
+
+/* HEADER */
+.header {
+    background: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 7%;
+    border-bottom: var(--boder);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.header .logo img {
+    height: 6.5rem;
+    border-radius: 100%;
+}
+
+.header .navbar a {
+    margin: 0 1rem;
+    font-size: 1.6rem;
+    color: #fff;
+}
+
+.header .navbar a:hover {
+    color: var(--main-color);
+    border-bottom: 0.1rem solid var(--main-color);
+    padding-bottom: 0.5rem;
+}
+
+.header .icons {
+    display: flex;
+    align-items: center;
+}
+
+header .icons div {
+    margin-left: 2rem;
+}
+header .icons div ion-icon {
+    color: #fff;
+    cursor: pointer;
+    font-size: 2.5rem;
+}
+
+header .icons div ion-icon:hover {
+    color: var(--main-color);
+}
+
+#menu-btn {
+    display: none;
+}
+
+/* HOME */
+.home {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    background: url(./image/fundo2.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-bottom: var(--boder);
+}
+
+.home::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.home .content {
+    max-width: 60rem;
+    position: relative;
+    z-index: 2;
+}
+
+.home .content h3 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.home .content p {
+    font-size: 2rem;
+    font-weight: lighter;
+    line-height: 1.8;
+    padding: 1rem 0;
+    color: #fff;
+}
+
+/* ABOUT */
+.about .row {
+    display: flex;
+    align-items: center;
+    background: var(--bg-card);
+    flex-wrap: wrap;
+    border: var(--boder);
+}
+
+.about .row .image {
+    flex: 1 1 45rem;
+}
+
+.about .row .image img {
+    width: 100%;
+}
+
+.about .row .content {
+    flex: 1 1 45rem;
+    padding: 2rem;
+}
+
+.about .row .content h3 {
+    font-size: 3rem;
+    color: #fff;
+}
+
+.about .row .content p {
+    font-size: 1.6rem;
+    color: #ccc;
+    padding: 1rem 0;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* MENU/GALERIA */
+.menu .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+
+.menu .box-container .box {
+    padding: 1rem;
+    text-align: center;
+    border: var(--boder);
+    background: var(--bg-card);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu .box-container .box img {
+    height: 40rem;
+    border-radius: 5%;
+    border: var(--boder);
+
+    /* border-radius: 100%; */
+}
+
+.menu .box-container .box h3 {
+    color: #fff;
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+
+.menu .box-container .box .icons a ion-icon {
+    height: 3rem;
+    width: 3rem;
+    line-height: 3rem;
+    font-size: 1.7rem;
+    /* border: var(--boder); */
+    color: #fff;
+    margin: 0.3rem;
+}
+
+.menu .box-container .box .price span {
+    font-size: 1.5rem;
+    text-decoration: line-through;
+    font-weight: lighter;
+}
+
+.menu .box-container .box:hover {
+    background-color: #829659;
+    transform: scale(1.1);
+}
+
+.menu .box-container .box img:hover {
+    transform: scale(1.01);
+}
+
+.menu .box-container .box .icons a ion-icon:hover {
+    color: var(--main-color);
+    transform: scale(1.1);
+}
+
+.image-modal-overlay {
+    position: fixed; /* Fica fixo na tela, por cima de tudo */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Fundo preto 70% transparente */
+    /* O segredo do desfoque está nesta linha abaixo: */
+    backdrop-filter: blur(10px);
+    z-index: 9999; /* Garante que fique na frente de qualquer outro elemento */
+
+    /* Centraliza a imagem que estiver dentro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer; /* Indica que clicar no fundo fecha */
+    opacity: 0; /* Começa invisível para animar */
+    animation: fadeIn 0.3s forwards; /* Animação suave de entrada */
+}
+
+/* A imagem grande centralizada */
+.image-modal-content {
+    max-width: 90%; /* Não deixa a imagem ultrapassar 90% da largura da tela */
+    max-height: 90%; /* Não deixa a imagem ultrapassar 90% da altura da tela */
+    border-radius: 1rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); /* Uma sombra elegante */
+    cursor: default; /* Clicar na imagem não faz nada (só no fundo fecha) */
+    transform: scale(0.8); /* Começa um pouco menor para animar */
+    animation: popIn 0.3s forwards 0.1s; /* Animação de "pulo" */
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+@keyframes popIn {
+    to {
+        transform: scale(1);
+    }
+}
+
+/* PRODUCTS / PROMOÇÕES */
+.products .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+
+.products .box-container .box {
+    text-align: center;
+    border: var(--boder);
+    padding: 2rem;
+    background-color: var(--bg-card);
+}
+
+.products .box-container .box:hover {
+    background-color: var(--bg-light);
+    transform: scale(1.1);
+}
+
+.products .box-container .box .icons a ion-icon {
+    height: 3rem;
+    width: 3rem;
+    line-height: 3rem;
+    font-size: 1.7rem;
+    border: var(--boder);
+    color: #fff;
+    margin: 0.3rem;
+}
+
+.products .box-container .box .icons a ion-icon:hover {
+    background: var(--main-color);
+}
+
+.products .box-container .box .image {
+    padding: 2.5rem 0;
+}
+
+.products .box-container .box .image img {
+    height: 25rem;
+    border-radius: 5%;
+}
+
+.products .box-container .box .content h3 {
+    color: #fff;
+    font-size: 2.5rem;
+}
+.products .box-container .box .content .stars {
+    padding: 1.5rem;
+}
+
+.products .box-container .box .content .stars i {
+    font-size: 1.9rem;
+    color: var(--main-color);
+}
+
+.products .box-container .box .content .price {
+    font-size: 2.5rem;
+    color: #fff;
+}
+
+.products .box-container .box .content .price span {
+    font-weight: lighter;
+    font-size: 1.8rem;
+    text-transform: lowercase;
+}
+
+/* REVIEW/AVALIAÇÕES */
+.review .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+
+.review .box-container .box {
+    border: var(--boder);
+    text-align: center;
+    padding: 3rem 2rem;
+    background-color: var(--bg-card);
+}
+
+.review .box-container .box p {
+    font-size: 1.7rem;
+    line-height: 1.8;
+    color: #ccc;
+    padding: 2rem 0;
+    text-align: justify;
+}
+
+.user {
+    height: 10rem;
+    width: 10rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.review .box-container .box h3 {
+    padding: 1rem 0;
+    font-size: 2.5rem;
+    color: #fff;
+}
+
+.review .box-container .box .stars {
+    color: var(--main-color);
+    font-size: 1.9rem;
+}
+
+/* FOOTER/RODAPÉ */
+.heading-footer {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 1.5rem;
+}
+
+.heading-footer span {
+    color: var(--main-color);
+    text-transform: uppercase;
+}
+
+.footer {
+    background: var(--bg);
+    text-align: center;
+    padding: 4rem 0;
+}
+
+.footer .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0 7%;
+}
+
+.footer-col {
+    flex: 1 1 25rem;
+    margin: 1rem;
+}
+
+.footer-col h4 {
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 1.5rem;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 1rem;
+}
+
+.footer-col ul li a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 1.6rem;
+    transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: var(--main-color);
+}
+
+.social-links {
+    display: flex;
+    color: #fff;
+    gap: 1rem;
+    font-size: 2rem;
+    margin-top: 1.5rem;
+    justify-content: center;
+}
+
+.social-links a {
+    color: #ccc;
+    font-size: 3rem;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--main-color);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 1.6rem;
+    border-top: var(--boder);
+    margin-top: 2rem;
+    color: #ccc;
+}
+
+/* Media queries - RESPONSIVIDADE */
+
+/* @media (condição) {
+    ESTILOS QUE SERÃO APLICADOS SE A CONDIÇÃO FOR VERDADEIRA
+ }
+     */
+
+@media (max-width: 991px) {
+    html {
+        font-size: 55%;
+    }
+
+    .header {
+        padding: 1.5rem 2rem;
+    }
+
+    section {
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    #menu-btn {
+        display: inline-block;
+    }
+    .header .navbar {
+        position: absolute;
+        top: 100%;
+        right: -100%;
+        background: #fff;
+        width: 30rem;
+        height: calc(100vh-9.5rem);
+    }
+
+    .header .navbar a {
+        color: var(--bg-card);
+        display: block;
+        margin: 1.5rem;
+        padding: 0.5rem;
+        font-size: 2rem;
+    }
+
+    .home {
+        background-position: left;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .home .content h3 {
+        font-size: 4.5rem;
+    }
+
+    .home .content p {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 450px) {
+    html {
+        font-size: 50%;
+    }
+}
